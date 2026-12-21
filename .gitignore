@@ -1,0 +1,25 @@
+# Dependencies (none required at runtime; kept for local tooling)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local environment
+.env
+.env.local
+
+# Build / coverage output (the agent itself is a single index.html)
+dist/
+coverage/
